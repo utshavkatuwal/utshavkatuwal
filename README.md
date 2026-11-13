@@ -181,17 +181,15 @@ Experiments in cross-platform mobile application development, Dart programming, 
 I'm focusing on strengthening the fundamentals before moving toward more advanced security engineering and hands-on labs.
 
 ---
-
-## 🔥 Current GitHub Streak
+## 🔥 GitHub Statistics
 
 <div align="center">
 
 <a href="https://github.com/utshavkatuwal">
-  <img src="https://streak-stats.demolab.com?user=utshavkatuwal&theme=transparent&hide_border=true&hide_longest_streak=true&hide_total_contributions=true" alt="Current GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=utshavkatuwal&theme=transparent&hide_border=true&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false" alt="GitHub Streak Statistics" />
 </a>
 
 </div>
-
 ---
 
 ## 🎯 My Goals
