@@ -1,212 +1,151 @@
- <div align="center">
+\<!--   UTSHAV KATUWAL   DESIGN: TITANIUM / GRAPHITE / CHROME -->
 
-# 👋 Hey, I'm Utshav Katuwal
+\<div align="center">
 
-### `BCS Cyber Security Student` · `Software Developer` · `Future Security Engineer`
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=210&color=0:090909,45:202020,100:454545&text=UTSHAV%20KATUWAL&fontSize=48&fontColor=D5D5D5&fontAlignY=43&desc=BUILDING%20SECURE%20SYSTEMS%20THROUGH%20CODE&descSize=12&descAlignY=66&descColor=A6A6A6&stroke=777777&strokeWidth=1](https://capsule-render.vercel.app/api?type=rect\&height=210\&color=0:090909,45:202020,100:454545\&text=UTSHAV%20KATUWAL\&fontSize=48\&fontColor=D5D5D5\&fontAlignY=43\&desc=BUILDING%20SECURE%20SYSTEMS%20THROUGH%20CODE\&descSize=12\&descAlignY=66\&descColor=A6A6A6\&stroke=777777\&strokeWidth=1)" />
 
-**Building software. Exploring systems. Learning to secure them.**
+\<br/>
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hello%2C+World!;Building+practical+software;Exploring+Linux+%26+Networking;Learning+Cybersecurity;Future+Security+Engineer" alt="Typing introduction" />
-</a>
+### CYBERSECURITY · SOFTWARE ENGINEERING · SECURITY RESEARCH
 
-<p>
-  <a href="https://www.linkedin.com/in/utshav-katuwal-69184b416/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://utshavkatuwal.com.np/"><img src="https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/utshavkatuwal"><img src="https://img.shields.io/badge/GitHub-Follow-white?style=flat-square&logo=github&logoColor=black" alt="GitHub" /></a>
-</p>
+\<br/>
 
-</div>
+
+\
+
+
+\</div>
 
 ---
 
-## 🧑‍💻 About Me
+## 01 / THE PROFILE
 
-🎓 Pursuing a **BCS in Cyber Security**
+I am **Utshav Katuwal**, a Cyber Security student and aspiring Security Engineer focused on understanding, building, and securing modern digital systems.
 
-💻 Building practical, real-world software projects
+My interests lie at the intersection of cybersecurity and software engineering — from application security and API vulnerabilities to networking, Linux, and secure architecture.
 
-🔐 Interested in cybersecurity, web security, and ethical hacking
+I believe in learning by building, questioning how systems work, and understanding how they can be made more secure.
 
-🐍 Working with Python, JavaScript, PHP, Dart, and C++
-
-📱 Exploring Flutter and cross-platform application development
-
-🐧 Learning Linux, computer networking, and system security
-
-🎨 Exploring UI/UX design with Figma
-
-🚀 Working toward becoming a Security Engineer
-
-> I learn by building, breaking, understanding, and improving.
+**Current direction:** Application Security · API Security · Network Security · Security Engineering
 
 ---
 
-## ⚡ Tech Stack
+## 02 / TECHNICAL ARSENAL
 
-### 💻 Programming Languages
+\<div align="center">
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,php,dart,html,css,sql&theme=dark" alt="Programming languages" />
-</p>
+### PROGRAMMING LANGUAGES
 
-### 📱 Development & Tools
+\<img src="[https://skillicons.dev/icons?i=python,js,ts,php,cpp,dart&theme=dark](https://skillicons.dev/icons?i=python,js,ts,php,cpp,dart\&theme=dark)" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,flutter,laravel,mysql,git,github,vscode,npm&theme=dark" alt="Development tools" />
-</p>
+\<br/>\<br/>
 
-### 🎨 Design
+### FRONTEND & APPLICATION DEVELOPMENT
 
-<p>
-  <img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma" />
-</p>
+\<img src="[https://skillicons.dev/icons?i=react,vite,html,css,tailwind,flutter&theme=dark](https://skillicons.dev/icons?i=react,vite,html,css,tailwind,flutter\&theme=dark)" />
 
-### 🔐 Cybersecurity & Systems
+\<br/>\<br/>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,bash,docker&theme=dark" alt="Linux, Bash and Docker" />
-</p>
+### BACKEND & DATABASE
 
-**Areas of interest:** Computer Networking · Linux Administration · Web Security · Ethical Hacking · Secure Software Development
+\<img src="[https://skillicons.dev/icons?i=fastapi,nodejs,postgres,mysql&theme=dark](https://skillicons.dev/icons?i=fastapi,nodejs,postgres,mysql\&theme=dark)" />
 
----
+\<br/>\<br/>
 
-## 🚀 Featured Projects
+### SYSTEMS & DEVELOPMENT TOOLS
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+\<img src="[https://skillicons.dev/icons?i=linux,git,github,docker,figma,vscode&theme=dark](https://skillicons.dev/icons?i=linux,git,github,docker,figma,vscode\&theme=dark)" />
 
-### 🔧 RepairConnect
+\</div>
 
-A service marketplace concept connecting customers with technicians through service requests and location-based discovery.
+**Security domains**
 
-**Stack**
-
-`Flutter` `Dart` `Laravel` `PHP` `MySQL`
-
-[Explore my repositories →](https://github.com/utshavkatuwal?tab=repositories)
-
-</td>
-    <td width="50%" valign="top">
-
-### 🎟️ EventFlow
-
-An event management and ticketing platform concept for event discovery, organizer workflows, bookings, and digital tickets.
-
-**Stack**
-
-`React` `JavaScript` `PHP` `MySQL`
-
-[View Repository →](https://github.com/utshavkatuwal/EventFlow)
-
-</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### 🏫 School LMS
-
-A school management platform concept designed to support student records, teacher workflows, admissions, fees, and attendance.
-
-**Stack**
-
-`PHP` `MySQL` `JavaScript`
-
-[Explore my repositories →](https://github.com/utshavkatuwal?tab=repositories)
-
-</td>
-    <td width="50%" valign="top">
-
-### 🤖 Jarvis
-
-A Python desktop assistant project exploring automation, voice interaction, web search, and conversational functionality.
-
-**Stack**
-
-`Python` `Automation` `Speech Recognition`
-
-[View Repository →](https://github.com/utshavkatuwal/JarvisMain)
-
-</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### 🔐 Cybersecurity Labs
-
-Hands-on learning projects focused on networking, Linux, web security, and cybersecurity fundamentals.
-
-**Focus**
-
-`Linux` `Networking` `Web Security`
-
-[Explore my repositories →](https://github.com/utshavkatuwal?tab=repositories)
-
-</td>
-    <td width="50%" valign="top">
-
-### 📱 Flutter Projects
-
-Experiments in cross-platform mobile application development, Dart programming, and practical mobile interfaces.
-
-**Stack**
-
-`Flutter` `Dart` `Figma`
-
-[Explore my repositories →](https://github.com/utshavkatuwal?tab=repositories)
-
-</td>
-  </tr>
-</table>
+`Application Security` · `API Security` · `OWASP` · `Broken Access Control` · `Networking` · `Linux`
 
 ---
 
-## 🧠 Currently Learning
+## 03 / FEATURED PROJECT
 
-```text
-> Linux & System Administration
-> Computer Networking
-> Cybersecurity Fundamentals
-> Web & Application Security
-> Python Programming
-> Flutter & Dart
-> UI/UX Design with Figma
-> Docker & Development Workflows
-> Ethical Hacking
-> Cloud & Security
-```
+\<div align="center">
 
-I'm focusing on strengthening the fundamentals before moving toward more advanced security engineering and hands-on labs.
+### ACCESSGUARD
 
----
-## 🔥 GitHub Statistics
+**API SECURITY & ACCESS CONTROL INTELLIGENCE**
 
-<div align="center">
+\<img src="[https://img.shields.io/badge/PROJECT-01-202020?style=flat-square&labelColor=090909&color=777777](https://img.shields.io/badge/PROJECT-01-202020?style=flat-square\&labelColor=090909\&color=777777)" /> \<img src="[https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-202020?style=flat-square&labelColor=090909&color=777777](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-202020?style=flat-square\&labelColor=090909\&color=777777)" />
 
-<a href="https://github.com/utshavkatuwal">
-  <img src="https://streak-stats.demolab.com?user=utshavkatuwal&theme=transparent&hide_border=true&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false" alt="GitHub Streak Statistics" />
-</a>
+\</div>
 
-</div>
----
+A security testing platform designed to discover API endpoints and identify Broken Access Control vulnerabilities.
 
-## 🎯 My Goals
+**Core capabilities**
 
-- Strengthen my computer networking and Linux fundamentals.
-- Build useful software with clean, maintainable code.
-- Develop practical cybersecurity and ethical hacking skills.
-- Learn to identify and fix security vulnerabilities responsibly.
-- Contribute to meaningful open-source projects.
-- Grow into a skilled Security Engineer.
+- API endpoint discovery and analysis.
+- IDOR / BOLA vulnerability testing.
+- Horizontal and vertical privilege escalation testing.
+- Security findings and reporting.
+- Role-based access control analysis.
+
+**Technology**
+
+`React` `TypeScript` `FastAPI` `Python` `PostgreSQL`
+
+\<div align="center">
+
+[VIEW PROJECT REPOSITORY](https://github.com/utshavkatuwal/AccessGuard)
+
+\</div>
 
 ---
 
-<div align="center">
+## 04 / CURRENT FOCUS
 
-### Learn. Build. Break. Secure.
+| DOMAIN               | DIRECTION                                   |
+| :------------------- | :------------------------------------------ |
+| Application Security | Web vulnerabilities and secure architecture |
+| API Security         | Endpoint discovery and access control       |
+| Network Security     | Networking fundamentals and infrastructure  |
+| Linux                | System administration and internals         |
+| Security Research    | Practical vulnerability analysis            |
 
-*Always learning. Always building.*
+---
 
-</div>
+## 05 / GITHUB ANALYTICS
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=utshavkatuwal&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C0C0C0&text_color=A0A0A0&icon_color=AAAAAA&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=utshavkatuwal\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=C0C0C0\&text_color=A0A0A0\&icon_color=AAAAAA\&include_all_commits=true)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=utshavkatuwal&layout=compact&hide_border=true&bg_color=0D1117&title_color=C0C0C0&text_color=A0A0A0&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=utshavkatuwal\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=C0C0C0\&text_color=A0A0A0\&langs_count=8)" />
+
+\<br/>\<br/>
+
+\<img width="90%" src="[https://streak-stats.demolab.com?user=utshavkatuwal&hide_border=true&background=0D1117&ring=C0C0C0&fire=AAAAAA&currStreakLabel=C0C0C0&sideLabels=A0A0A0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777](https://streak-stats.demolab.com?user=utshavkatuwal\&hide_border=true\&background=0D1117\&ring=C0C0C0\&fire=AAAAAA\&currStreakLabel=C0C0C0\&sideLabels=A0A0A0\&currStreakNum=FFFFFF\&sideNums=FFFFFF\&dates=777777)" />
+
+\<br/>\<br/>
+
+\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=utshavkatuwal&bg_color=0D1117&color=C0C0C0&line=777777&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=utshavkatuwal\&bg_color=0D1117\&color=C0C0C0\&line=777777\&point=FFFFFF\&area=true\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 06 / CONNECT
+
+\<div align="center">
+
+**OPEN TO LEARNING · BUILDING · COLLABORATING**
+
+For meaningful conversations, technical collaboration, and opportunities in cybersecurity and software engineering.
+
+\<br/>
+
+[LINKEDIN](https://www.linkedin.com/in/utshav-katuwal-69184b416/)   /   [GITHUB](https://github.com/utshavkatuwal)   /   [WEBSITE](https://utshavkatuwal.com.np)
+
+\<br/>
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=65&color=0:454545,50:202020,100:090909&section=footer&fontColor=C0C0C0](https://capsule-render.vercel.app/api?type=rect\&height=65\&color=0:454545,50:202020,100:090909\&section=footer\&fontColor=C0C0C0)" />
+
+\<sub>UTSHAV KATUWAL · NEPAL · ENGINEERING WITH INTENTION.\</sub>
+
+\</div>
