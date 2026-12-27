@@ -1,62 +1,133 @@
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:08090B,45:25282C,100:555B61&text=UTSHAV%20KATUWAL&fontSize=52&fontColor=E1E4E7&fontAlignY=42&desc=BUILDING%20SECURE%20SYSTEMS%20THROUGH%20CODE&descSize=12&descAlignY=66&descColor=B8BEC4&stroke=858B91&strokeWidth=1" />
-CYBERSECURITY STUDENT  /  ASPIRING SECURITY ENGINEER
+<p align="center">
+  <img src="./assets/titanium-header.svg" width="100%" alt="UTSHAV KATUWAL — building secure systems through code. Cybersecurity student and aspiring security engineer based in Nepal." />
+</p>
 
-WEBSITE   ·   LINKEDIN   ·   GITHUB
-</div><h2 align="center">01 &nbsp; / &nbsp; PROFILE</h2>I’m Utshav Katuwal, a Cyber Security student focused on the engineering, analysis, and security of modern digital systems.
+<p align="center">
+  <a href="https://github.com/utshavkatuwal">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/utshav-katuwal-69184b416/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://utshavkatuwal.com.np">Portfolio</a>
+</p>
 
-I work across software development and cybersecurity, with particular interests in application security, API security, network fundamentals, Linux, and secure system design.
+## Profile
 
-My approach is practical: understand the system, examine its weaknesses, and build better solutions.
-<h2 align="center">02 &nbsp; / &nbsp; TECHNICAL ARSENAL</h2><div align="center">PROGRAMMING
-<img src="https://skillicons.dev/icons?i=python,js,ts,php,cpp,dart&theme=dark" />
+I’m a cybersecurity student based in Nepal, interested in software engineering and the security of real-world applications—from API access control to networking, Linux, and secure system architecture. I enjoy building practical projects, understanding how systems behave, and turning weaknesses into better engineering decisions.
 
+<p align="center">
+  <img src="./assets/metallic-divider.svg" width="100%" alt="" />
+</p>
 
-FRONTEND & APPLICATION DEVELOPMENT
-<img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind,flutter&theme=dark" />
+## Technical profile
 
+### Technologies and tools
 
-BACKEND & DATA
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,mysql&theme=dark" />
+| Domain | Toolkit |
+|:--|:--|
+| **Programming languages** | <img src="https://cdn.simpleicons.org/python/737B83" width="16" height="16" alt=""> Python &nbsp; <img src="https://cdn.simpleicons.org/javascript/737B83" width="16" height="16" alt=""> JavaScript &nbsp; <img src="https://cdn.simpleicons.org/typescript/737B83" width="16" height="16" alt=""> TypeScript &nbsp; <img src="https://cdn.simpleicons.org/php/737B83" width="16" height="16" alt=""> PHP &nbsp; <img src="https://cdn.simpleicons.org/cplusplus/737B83" width="16" height="16" alt=""> C++ &nbsp; <img src="https://cdn.simpleicons.org/dart/737B83" width="16" height="16" alt=""> Dart |
+| **Frontend and application development** | <img src="https://cdn.simpleicons.org/react/737B83" width="16" height="16" alt=""> React &nbsp; <img src="https://cdn.simpleicons.org/vite/737B83" width="16" height="16" alt=""> Vite &nbsp; <img src="https://cdn.simpleicons.org/html5/737B83" width="16" height="16" alt=""> HTML &nbsp; <img src="https://cdn.simpleicons.org/css3/737B83" width="16" height="16" alt=""> CSS &nbsp; <img src="https://cdn.simpleicons.org/tailwindcss/737B83" width="16" height="16" alt=""> Tailwind CSS &nbsp; <img src="https://cdn.simpleicons.org/flutter/737B83" width="16" height="16" alt=""> Flutter |
+| **Backend and database** | <img src="https://cdn.simpleicons.org/fastapi/737B83" width="16" height="16" alt=""> FastAPI &nbsp; <img src="https://cdn.simpleicons.org/nodedotjs/737B83" width="16" height="16" alt=""> Node.js &nbsp; <img src="https://cdn.simpleicons.org/postgresql/737B83" width="16" height="16" alt=""> PostgreSQL &nbsp; <img src="https://cdn.simpleicons.org/mysql/737B83" width="16" height="16" alt=""> MySQL |
+| **Systems and development environment** | <img src="https://cdn.simpleicons.org/linux/737B83" width="16" height="16" alt=""> Linux &nbsp; <img src="https://cdn.simpleicons.org/archlinux/737B83" width="16" height="16" alt=""> Arch Linux &nbsp; <img src="https://cdn.simpleicons.org/git/737B83" width="16" height="16" alt=""> Git &nbsp; <img src="https://cdn.simpleicons.org/github/737B83" width="16" height="16" alt=""> GitHub &nbsp; <img src="https://cdn.simpleicons.org/docker/737B83" width="16" height="16" alt=""> Docker &nbsp; <img src="https://cdn.simpleicons.org/figma/737B83" width="16" height="16" alt=""> Figma &nbsp; <img src="https://cdn.simpleicons.org/visualstudiocode/737B83" width="16" height="16" alt=""> VS Code |
+| **Cybersecurity interests** | Application security · API security · OWASP · Broken Access Control · IDOR / BOLA · Network security · Linux security · Ethical hacking |
 
+*Technologies are grouped for clarity, not ranked by proficiency. Cybersecurity topics are areas of interest and study.*
 
-SYSTEMS & TOOLS
-<img src="https://skillicons.dev/icons?i=linux,git,github,docker,figma,vscode&theme=dark" /></div>
-Security interests
+<p align="center">
+  <img src="./assets/metallic-divider.svg" width="100%" alt="" />
+</p>
 
-Application Security   API Security   OWASP   Broken Access Control   Networking   Linux
-<h2 align="center">03 &nbsp; / &nbsp; SELECTED WORK</h2><div align="center">ACCESSGUARD
-API SECURITY · ACCESS CONTROL TESTING
-<img src="https://img.shields.io/badge/FOCUS-BROKEN_ACCESS_CONTROL-25282C?style=flat-square&labelColor=101214&color=737B83" />
-<img src="https://img.shields.io/badge/STACK-REACT_%2F_FASTAPI-25282C?style=flat-square&labelColor=101214&color=737B83" /></div>
-An API security testing platform built to discover endpoints and identify Broken Access Control vulnerabilities, including IDOR/BOLA and horizontal or vertical privilege escalation.
+## Featured work
 
-Core areas
-- API endpoint discovery and analysis
-- Access-control testing
-- IDOR / BOLA vulnerability assessment
-- Horizontal and vertical privilege escalation testing
-- Findings, reporting, and security intelligence
-Technology: React TypeScript FastAPI Python PostgreSQL
-<div align="center">
-EXPLORE ACCESSGUARD →
-</div><h2 align="center">04 &nbsp; / &nbsp; CURRENT FOCUS</h2>AREA	FOCUS
-Application Security	Web vulnerabilities and secure architecture
-API Security	Endpoint discovery and access control
-Network Security	Networking fundamentals and infrastructure
-Linux	System administration and internals
-Security Research	Practical vulnerability analysis
-<h2 align="center">05 &nbsp; / &nbsp; GITHUB ANALYTICS</h2><div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=utshavkatuwal&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C7CDD3&text_color=A5ADB5&icon_color=B8C0C7&include_all_commits=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utshavkatuwal&layout=compact&hide_border=true&bg_color=0D1117&title_color=C7CDD3&text_color=A5ADB5&langs_count=8" />
+<p align="center">
+  <img src="./assets/accessguard-showcase.svg" width="100%" alt="Conceptual AccessGuard access-control testing model. This illustration is not a product screenshot." />
+</p>
 
+<p align="center"><sub>Concept illustration based on AccessGuard’s stated scope; not a captured product interface.</sub></p>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=utshavkatuwal&hide_border=true&background=0D1117&ring=B8C0C7&fire=8D969F&currStreakLabel=C7CDD3&sideLabels=A5ADB5&currStreakNum=E5E8EB&sideNums=E5E8EB&dates=777F87" />
+### AccessGuard
 
+An API security testing platform designed to discover endpoints and identify Broken Access Control vulnerabilities, including IDOR / BOLA and horizontal and vertical privilege escalation.
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=utshavkatuwal&bg_color=0D1117&color=C7CDD3&line=858E97&point=E5E8EB&area=true&hide_border=true" /></div><h2 align="center">06 &nbsp; / &nbsp; CONNECT</h2><div align="center">OPEN TO BUILDING · LEARNING · COLLABORATING
+- **Core capabilities:** Endpoint discovery; Broken Access Control testing; IDOR / BOLA; horizontal and vertical privilege escalation.
+- **Stack:** React · TypeScript · FastAPI · Python · PostgreSQL
+- **Repository:** [github.com/utshavkatuwal/AccessGuard](https://github.com/utshavkatuwal/AccessGuard)
 
-For thoughtful conversations, technical collaboration, and opportunities in cybersecurity and software engineering.
+<p align="center">
+  <img src="./assets/metallic-divider.svg" width="100%" alt="" />
+</p>
 
-LINKEDIN   /   GITHUB   /   PORTFOLIO
+## GitHub activity
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=75&color=0:555B61,50:25282C,100:08090B&section=footer&fontColor=CED3D8" /><sub>UTSHAV KATUWAL   ·   NEPAL   ·   ENGINEERING WITH INTENTION</sub>
-</div>
+A live view of public-account activity. These cards are generated by their respective services and may refresh on different cache schedules.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img
+        src="https://github-readme-stats.vercel.app/api?username=utshavkatuwal&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=none&amp;hide_border=true&amp;bg_color=08090B&amp;title_color=E5E8EB&amp;text_color=AEB5BC&amp;icon_color=737B83&amp;card_width=495&amp;custom_title=GitHub%20Overview"
+        width="100%"
+        alt="GitHub overview statistics, including stars, commits, pull requests, issues, and contributed repositories."
+      />
+    </td>
+    <td width="50%" align="center">
+      <img
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=utshavkatuwal&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=08090B&amp;title_color=E5E8EB&amp;text_color=AEB5BC&amp;card_width=495&amp;custom_title=Language%20Distribution"
+        width="100%"
+        alt="Compact GitHub top programming languages chart."
+      />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img
+    src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Futshavkatuwal&amp;query=%24.public_repos&amp;label=Public%20repositories&amp;color=252A2F&amp;labelColor=111315&amp;style=flat"
+    alt="Live public repository count from the GitHub user API."
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=utshavkatuwal&amp;hide_border=true&amp;background=08090B&amp;stroke=252A2F&amp;ring=AEB5BC&amp;fire=E5E8EB&amp;currStreakNum=E5E8EB&amp;sideNums=AEB5BC&amp;currStreakLabel=AEB5BC&amp;sideLabels=737B83&amp;dates=737B83"
+    width="495"
+    alt="GitHub contribution streak statistics."
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=utshavkatuwal&amp;bg_color=08090b&amp;color=aeb5bc&amp;line=737b83&amp;point=e5e8eb&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Activity"
+    width="100%"
+    alt="GitHub contribution activity graph."
+  />
+</p>
+
+<p align="center">
+  <img src="./assets/metallic-divider.svg" width="100%" alt="" />
+</p>
+
+## Current focus
+
+| Track | Direction |
+|:--|:--|
+| **API and application security** | API security, application security, and access-control testing |
+| **Systems** | Networking fundamentals and Linux systems |
+| **Secure engineering** | Secure application architecture and practical cybersecurity research |
+
+<p align="center">
+  <img src="./assets/metallic-divider.svg" width="100%" alt="" />
+</p>
+
+## Connect
+
+<p align="center">
+  <a href="https://github.com/utshavkatuwal">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/utshav-katuwal-69184b416/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://utshavkatuwal.com.np">Portfolio</a>
+</p>
+
+<p align="center">
+  <img src="./assets/titanium-footer.svg" width="100%" alt="Utshav Katuwal — building secure systems through code." />
+</p>
