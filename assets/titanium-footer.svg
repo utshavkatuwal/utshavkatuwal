@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="footer-title footer-desc">
+  <title id="footer-title">Utshav Katuwal — profile footer</title>
+  <desc id="footer-desc">A restrained titanium footer repeating the profile name and the tagline Building Secure Systems Through Code.</desc>
+
+  <defs>
+    <linearGradient id="footer-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111315"/>
+      <stop offset=".5" stop-color="#08090B"/>
+      <stop offset="1" stop-color="#111315"/>
+    </linearGradient>
+
+    <linearGradient id="footer-chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#737B83"/>
+      <stop offset=".32" stop-color="#E5E8EB"/>
+      <stop offset=".58" stop-color="#737B83"/>
+      <stop offset=".82" stop-color="#DCE0E3"/>
+      <stop offset="1" stop-color="#737B83"/>
+    </linearGradient>
+
+    <linearGradient id="footer-rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3B4147" stop-opacity=".06"/>
+      <stop offset=".3" stop-color="#737B83" stop-opacity=".52"/>
+      <stop offset=".5" stop-color="#AEB5BC" stop-opacity=".68"/>
+      <stop offset=".7" stop-color="#737B83" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#3B4147" stop-opacity=".06"/>
+    </linearGradient>
+
+    <pattern id="footer-brush" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 1H8" stroke="#E5E8EB" stroke-opacity=".023" stroke-width=".5"/>
+      <path d="M0 4H8" stroke="#737B83" stroke-opacity=".02" stroke-width=".5"/>
+      <path d="M0 7H8" stroke="#08090B" stroke-opacity=".14" stroke-width=".5"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="170" fill="url(#footer-bg)"/>
+  <rect width="1200" height="170" fill="url(#footer-brush)" opacity=".66"/>
+  <path d="M32 25H1168" stroke="url(#footer-rule)" stroke-width="1"/>
+  <path d="M32 145H1168" stroke="url(#footer-rule)" stroke-width="1"/>
+
+  <path d="M48 52V35H65M1135 35H1152V52M48 118V135H65M1135 135H1152V118"
+        fill="none" stroke="#737B83" stroke-opacity=".48" stroke-width="1"/>
+
+  <rect x="72" y="56" width="52" height="52" rx="2" fill="#111315" stroke="#737B83" stroke-opacity=".62"/>
+  <path d="M79 63H117V101H79Z" fill="none" stroke="#3B4147" stroke-width=".8"/>
+  <text x="98" y="89" text-anchor="middle" fill="url(#footer-chrome)" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="1.5">
+    UK
+  </text>
+
+  <text x="148" y="78" fill="url(#footer-chrome)" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="2.5">
+    UTSHAV KATUWAL
+  </text>
+  <text x="148" y="105" fill="#AEB5BC" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="600" letter-spacing="1.8">
+    BUILDING SECURE SYSTEMS THROUGH CODE.
+  </text>
+
+  <text x="1128" y="73" text-anchor="end" fill="#AEB5BC" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="600" letter-spacing="2">
+    NEPAL
+  </text>
+  <text x="1128" y="96" text-anchor="end" fill="#737B83" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="600" letter-spacing="1.2">
+    CYBERSECURITY / SOFTWARE ENGINEERING
+  </text>
+  <text x="1128" y="119" text-anchor="end" fill="#737B83" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4">
+    UTSHAVKATUWAL.COM.NP
+  </text>
+</svg>

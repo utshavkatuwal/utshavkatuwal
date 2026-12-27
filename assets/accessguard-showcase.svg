@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="accessguard-title accessguard-desc">
+  <title id="accessguard-title">AccessGuard — API access-control testing concept</title>
+  <desc id="accessguard-desc">A titanium-toned conceptual illustration of endpoint discovery, authorization-context testing, and Broken Access Control categories. It is not a screenshot of the application.</desc>
+
+  <defs>
+    <linearGradient id="ag-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111315"/>
+      <stop offset=".55" stop-color="#08090B"/>
+      <stop offset="1" stop-color="#111315"/>
+    </linearGradient>
+
+    <radialGradient id="ag-light" cx="72%" cy="10%" r="72%">
+      <stop offset="0" stop-color="#737B83" stop-opacity=".19"/>
+      <stop offset=".52" stop-color="#252A2F" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#08090B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="ag-chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#626B72"/>
+      <stop offset=".18" stop-color="#E5E8EB"/>
+      <stop offset=".36" stop-color="#858E95"/>
+      <stop offset=".55" stop-color="#F3F5F6"/>
+      <stop offset=".72" stop-color="#737B83"/>
+      <stop offset=".88" stop-color="#DCE0E3"/>
+      <stop offset="1" stop-color="#8B949B"/>
+    </linearGradient>
+
+    <linearGradient id="ag-rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3B4147" stop-opacity=".14"/>
+      <stop offset=".5" stop-color="#AEB5BC" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#3B4147" stop-opacity=".14"/>
+    </linearGradient>
+
+    <pattern id="ag-brush" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 1H8" stroke="#E5E8EB" stroke-opacity=".023" stroke-width=".5"/>
+      <path d="M0 4H8" stroke="#737B83" stroke-opacity=".02" stroke-width=".5"/>
+      <path d="M0 7H8" stroke="#08090B" stroke-opacity=".14" stroke-width=".5"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="500" rx="5" fill="url(#ag-bg)"/>
+  <rect width="1200" height="500" rx="5" fill="url(#ag-light)"/>
+  <rect width="1200" height="500" rx="5" fill="url(#ag-brush)" opacity=".66"/>
+  <rect x="20" y="20" width="1160" height="460" rx="3" fill="none" stroke="#3B4147" stroke-opacity=".84"/>
+  <rect x="27" y="27" width="1146" height="446" rx="2" fill="none" stroke="#737B83" stroke-opacity=".14"/>
+
+  <path d="M47 89V47H89M1111 47H1153V89M47 411V453H89M1111 453H1153V411"
+        fill="none" stroke="#AEB5BC" stroke-opacity=".48" stroke-width="1"/>
+  <path d="M472 44V456" stroke="#3B4147" stroke-width="1"/>
+  <path d="M473 44V456" stroke="#737B83" stroke-opacity=".12" stroke-width=".6"/>
+
+  <text x="62" y="78" fill="#AEB5BC" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="600" letter-spacing="2.1">
+    API SECURITY / ACCESS CONTROL
+  </text>
+
+  <text x="61" y="151" fill="#090A0C" stroke="#050607" stroke-width="2" paint-order="stroke"
+        font-family="Arial, Helvetica, sans-serif" font-size="47" font-weight="800" letter-spacing="2.1">
+    ACCESSGUARD
+  </text>
+  <text x="61" y="145" fill="url(#ag-chrome)" stroke="#E5E8EB" stroke-opacity=".3" stroke-width=".9" paint-order="stroke"
+        font-family="Arial, Helvetica, sans-serif" font-size="47" font-weight="800" letter-spacing="2.1">
+    ACCESSGUARD
+  </text>
+
+  <text x="63" y="188" fill="#E5E8EB" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" letter-spacing="2">
+    API SECURITY TESTING
+  </text>
+  <text x="63" y="212" fill="#AEB5BC" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="600" letter-spacing="1.6">
+    BROKEN ACCESS CONTROL
+  </text>
+
+  <path d="M62 235H429" stroke="url(#ag-rule)" stroke-width="1"/>
+
+  <text x="63" y="266" fill="#737B83" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.8">
+    PLATFORM FOCUS
+  </text>
+
+  <circle cx="70" cy="298" r="4" fill="#AEB5BC"/>
+  <circle cx="70" cy="337" r="4" fill="#AEB5BC"/>
+  <circle cx="70" cy="376" r="4" fill="#AEB5BC"/>
+  <path d="M70 302V333M70 341V372" stroke="#737B83" stroke-opacity=".52" stroke-width="1"/>
+
+  <text x="88" y="302" fill="#D3D7DA" font-family="Arial, Helvetica, sans-serif" font-size="12">
+    Endpoint discovery
+  </text>
+  <text x="88" y="341" fill="#D3D7DA" font-family="Arial, Helvetica, sans-serif" font-size="12">
+    Access-control assessment
+  </text>
+  <text x="88" y="380" fill="#D3D7DA" font-family="Arial, Helvetica, sans-serif" font-size="12">
+    Privilege escalation
+  </text>
+
+  <path d="M62 407H429" stroke="url(#ag-rule)" stroke-width="1"/>
+  <text x="63" y="438" fill="#737B83" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="600" letter-spacing="1.5">
+    STACK
+  </text>
+  <text x="109" y="438" fill="#AEB5BC" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="600" letter-spacing=".65">
+    REACT · TYPESCRIPT · FASTAPI · PYTHON · POSTGRESQL
+  </text>
+
+  <text x="508" y="73" fill="#E5E8EB" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="600" letter-spacing="1.8">
+    ACCESS-CONTROL TEST MODEL
+  </text>
+  <text x="1148" y="73" text-anchor="end" fill="#737B83" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="600" letter-spacing="1.5">
+    CONCEPTUAL
+  </text>
+  <path d="M508 88H1148" stroke="url(#ag-rule)" stroke-width=".8"/>
+
+  <rect x="508" y="108" width="198" height="98" rx="4" fill="#111315" stroke="#3B4147"/>
+  <rect x="722" y="108" width="198" height="98" rx="4" fill="#111315" stroke="#3B4147"/>
+  <rect x="936" y="108" width="212" height="98" rx="4" fill="#111315" stroke="#3B4147"/>
+
+  <path d="M508 108H706" stroke="#AEB5BC" stroke-opacity=".55" stroke-width="1"/>
+  <path d="M722 108H920" stroke="#AEB5BC" stroke-opacity=".55" stroke-width="1"/>
+  <path d="M936 108H1148" stroke="#AEB5BC" stroke-opacity=".55" stroke-width="1"/>
+
+  <text x="526" y="139" fill="#737B83" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="600" letter-spacing="1.2">
+    01 / DISCOVER
+  </text>
+  <text x="526" y="172" fill="#E5E8EB" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">
+    API endpoints
+  </text>
+
+  <text x="740" y="139" fill="#737B83" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="600" letter-spacing="1.2">
+    02 / TEST
+  </text>
+  <text x="740" y="172" fill="#E5E8EB" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">
+    Access boundaries
+  </text>
+
+  <text x="954" y="139" fill="#737B83" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="600" letter-spacing="1.2">
+    03 / IDENTIFY
+  </text>
+  <text x="954" y="172" fill="#E5E8EB" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600">
+    Access-control flaws
+  </text>
+
+  <path d="M708 157H718M916 157H932" stroke="#737B83" stroke-width="1"/>
+  <path d="M715 153L719 157L715 161" fill="none" stroke="#AEB5BC" stroke-width="1"/>
+  <path d="M929 153L933 157L929 161" fill="none" stroke="#AEB5BC" stroke-width="1"/>
+
+  <text x="508" y="239" fill="#AEB5BC" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.6">
+    AUTHORIZATION CONTEXTS
+  </text>
+
+  <rect x="508" y="258" width="260" height="76" rx="4" fill="#111315" stroke="#3B4147"/>
+  <rect x="868" y="258" width="260" height="76" rx="4" fill="#111315" stroke="#3B4147"/>
+
+  <circle cx="532" cy="286" r="8" fill="none" stroke="#AEB5BC" stroke-width="1"/>
+  <path d="M519 315C520 304 525 300 532 300C539 300 544 304 545 315" fill="none" stroke="#737B83" stroke-width="1"/>
+  <text x="557" y="285" fill="#E5E8EB" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" letter-spacing="1">
+    SUBJECT A
+  </text>
+  <text x="557" y="310" fill="#737B83" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="600" letter-spacing="1">
+    REQUEST CONTEXT
+  </text>
+
+  <circle cx="892" cy="286" r="8" fill="none" stroke="#AEB5BC" stroke-width="1"/>
+  <path d="M879 315C880 304 885 300 892 300C899 300 904 304 905 315" fill="none" stroke="#737B83" stroke-width="1"/>
+  <text x="917" y="285" fill="#E5E8EB" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" letter-spacing="1">
+    SUBJECT B
+  </text>
+  <text x="917" y="310" fill="#737B83" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="600" letter-spacing="1">
+    ALTERNATE CONTEXT
+  </text>
+
+  <path d="M768 296H793M843 296H868" stroke="#737B83" stroke-width="1"/>
+  <path d="M789 292L793 296L789 300M847 292L843 296L847 300" fill="none" stroke="#AEB5BC" stroke-width="1"/>
+  <rect x="793" y="281" width="50" height="30" rx="3" fill="#08090B" stroke="#3B4147"/>
+  <text x="818" y="300" text-anchor="middle" fill="#AEB5BC" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="600" letter-spacing=".8">
+    COMPARE
+  </text>
+  <text x="818" y="350" text-anchor="middle" fill="#737B83" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="600" letter-spacing="1">
+    ROLE / OBJECT
+  </text>
+
+  <text x="508" y="380" fill="#737B83" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4">
+    VULNERABILITY CLASSES IN SCOPE
+  </text>
+
+  <rect x="508" y="394" width="164" height="38" rx="3" fill="#111315" stroke="#3B4147"/>
+  <rect x="682" y="394" width="220" height="38" rx="3" fill="#111315" stroke="#3B4147"/>
+  <rect x="912" y="394" width="220" height="38" rx="3" fill="#111315" stroke="#3B4147"/>
+
+  <text x="590" y="418" text-anchor="middle" fill="#DCE0E3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1">
+    IDOR / BOLA
+  </text>
+  <text x="792" y="418" text-anchor="middle" fill="#DCE0E3" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="600" letter-spacing=".65">
+    HORIZONTAL PRIVILEGE ESCALATION
+  </text>
+  <text x="1022" y="418" text-anchor="middle" fill="#DCE0E3" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="600" letter-spacing=".65">
+    VERTICAL PRIVILEGE ESCALATION
+  </text>
+</svg>
+

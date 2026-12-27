@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" role="img" aria-label="Subtle titanium divider">
+  <defs>
+    <linearGradient id="divider-metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#737B83" stop-opacity="0"/>
+      <stop offset=".18" stop-color="#3B4147" stop-opacity=".46"/>
+      <stop offset=".42" stop-color="#AEB5BC" stop-opacity=".74"/>
+      <stop offset=".5" stop-color="#E5E8EB" stop-opacity=".84"/>
+      <stop offset=".58" stop-color="#AEB5BC" stop-opacity=".74"/>
+      <stop offset=".82" stop-color="#3B4147" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#737B83" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="divider-chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#737B83"/>
+      <stop offset=".42" stop-color="#E5E8EB"/>
+      <stop offset=".68" stop-color="#737B83"/>
+      <stop offset="1" stop-color="#AEB5BC"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M48 14H1152" stroke="url(#divider-metal)" stroke-width="1"/>
+  <path d="M594 14L600 8L606 14L600 20Z" fill="url(#divider-chrome)" stroke="#737B83" stroke-width=".55"/>
+  <circle cx="600" cy="14" r="1.4" fill="#111315"/>
+  <path d="M80 10V18M1120 10V18" stroke="#737B83" stroke-opacity=".45" stroke-width=".8"/>
+</svg>
